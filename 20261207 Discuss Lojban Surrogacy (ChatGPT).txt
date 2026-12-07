@@ -1,0 +1,192 @@
+20261207 Discuss Lojban Surrogacy (ChatGPT)
+Viktor Nonong Medrano
+
+VIK: 2026-12-07. I want to talk about Lojban as a surrogate language for natural indigenous languages: Amerindian, Pacific, Australian Aboriginal, etc. Lojban has features, like evidentials, omnipredicativity, etc., that make it so. I find that most people just focus on the “geeky” aspect of Lojban, its mathematical logic.
+
+CHATGPT:
+
+I think you’re identifying a particularly interesting and underappreciated dimension of Lojban: it can be viewed not merely as a language of mathematical logic, but as an experimental language for exploring ways of organizing human experience that differ substantially from those of the major European languages.
+
+In fact, I would distinguish two rather different ways of appreciating Lojban:
+	•	The logical-engineering perspective: Lojban as a language of precision, unambiguous grammatical structure, predicate logic, and computer-oriented expression.
+	•	The linguistic-anthropological perspective: Lojban as a laboratory for exploring alternative grammatical worldviews, including features associated with indigenous languages of the Americas, the Pacific, and Australia.
+
+I find the second perspective especially fruitful.
+
+Your idea of using Lojban as a surrogate for indigenous languages is worth developing, although I would make one distinction: Lojban cannot reproduce the cultural worldview or complete linguistic structure of any particular indigenous language. But it can provide a framework for experimenting with grammatical features that English, French, and other familiar European languages do not naturally foreground.
+
+1. Evidentiality: knowing is part of saying
+
+This is perhaps your strongest example.
+
+Lojban has a set of evidential indicators that explicitly identify the speaker’s relationship to a statement. The Complete Lojban Language describes these as having been derived from lists describing several American Indian languages. lojban.org +1
+
+Consider some of them:
+Lojban	Meaning
+za’a	I observe this directly
+ti’e	I hear this as hearsay
+ja’o	I conclude this
+ka’u	I know this through cultural knowledge
+se’o	I know this through internal experience
+pe’i	I opine this
+ru’a	I postulate this
+ba’a	I anticipate, experience, or remember this
+ I particularly like ka'u, because it opens an interesting possibility: knowledge inherited through one’s culture can be grammatically distinguished from knowledge acquired through direct observation or deduction.
+Imagine an indigenous elder explaining a traditional account of the origin of a mountain. The speaker could distinguish:
+	•	What they personally witnessed.
+	•	What their grandparents taught them.
+	•	What the community traditionally knows.
+	•	What they themselves infer.
+	•	What they regard as sacred or experiential knowledge.
+
+English can communicate all these distinctions, but Lojban gives us compact grammatical indicators for doing so.
+
+There is an important qualification: Lojban’s evidential system is an experimental inventory, not a complete reproduction of any one indigenous evidential system. Some natural languages have obligatory grammatical evidentiality, whereas Lojban generally allows speakers to leave the source unmarked.
+
+2. Omnipredicativity: a different way of conceptualizing reality
+
+This is another particularly fascinating direction.
+
+Lojban’s predicate-based architecture makes it possible to approach descriptions of the world without imposing the familiar European distinction between nouns, verbs, and adjectives.
+
+For example:
+	•	Something can be described through what it does.
+	•	Something can be described through what it is.
+	•	Something can be described through its relationship with another thing.
+	•	An event, state, property, or relationship can itself become something we discuss.
+
+This is compatible with an interest in omnipredicative language structures.
+I would distinguish omnipredicativity in its stricter typological sense from Lojban’s general predicate orientation, however. They are related ideas, not necessarily identical grammatical systems.
+
+The broader philosophical attraction is that we need not always begin with a world of discrete things and subsequently attach actions and qualities to them.
+
+We can instead begin with relationships, processes, and properties.
+
+That is a productive way of exploring alternative grammatical architectures, particularly when comparing languages whose structures differ from familiar European models.
+
+3. Beyond the Americas: Pacific and Australian possibilities
+
+I would extend your idea into several comparative research directions:
+
+Linguistic-cultural area	Features worth investigating
+Amerindian	Evidentiality, polysynthesis, incorporation, relational classification
+Australian Aboriginal	Kinship-based grammatical relationships, complex spatial systems, evidentiality
+Polynesian	Inclusive/exclusive pronouns, possessive classifications, spatial and directional systems
+Melanesian	Complex pronoun systems, serial verbs, semantic classification
+Amazonian	Evidentiality, number distinctions, person and knowledge-source marking
+ These are research directions, not assertions that all languages in any one region share these features.
+
+For instance, inclusive and exclusive first-person plural pronouns are especially interesting. English we can mean either you and I or I and someone else, but not you.
+
+Lojban’s mi'o and mi'a provide this distinction:
+	•	mi'o: you and I (inclusive).
+	•	mi'a: I and others, excluding you.
+
+That is a wonderful example of a distinction found in numerous natural languages being incorporated into a planned language.
+
+4. Lojban as a cross-cultural experimental language
+
+I would actually propose a broader project:
+
+Lojban as a framework for comparative linguistic experimentation.
+
+Rather than asking whether Lojban is logical enough to describe mathematics, we could ask whether it can accommodate grammatical distinctions that are underrepresented in major international languages.
+
+Some possibilities:
+
+Dimension	Experimental direction
+Evidentiality	Distinguish seeing, hearing, remembering, inferring, and culturally inherited knowledge
+Person	Inclusive and exclusive we; different relationships between speaker and listener
+Space	Elaborate directional and positional descriptions
+Time	Cyclical, seasonal, experiential, and event-oriented temporal distinctions
+Classification	Alternative ways of categorizing living things, objects, and natural phenomena
+Kinship	Grammatical expression of complex familial and social relationships
+Animacy	Different treatments of humans, animals, plants, spirits, and inanimate objects
+Predication	Describing reality through processes, relationships, and properties rather than primarily through nouns
+ There is an especially interesting opportunity here involving animacy and spirituality. One could experiment with expressing relationships between humans, animals, plants, geographical features, and spiritual entities without automatically treating the latter as merely figurative or metaphorical.
+
+That might be particularly interesting for exploring Aboriginal Australian, Native American, and Pacific cosmological vocabularies, while respecting the differences between their respective traditions.
+
+5. Why I think the geeky reputation is limiting
+
+Lojban’s mathematical logic is certainly one of its defining attractions. But it is only one dimension of its expressive architecture.
+
+Consider this contrast:
+	•	A computer scientist might appreciate Lojban because it can express logical relationships precisely.
+	•	An anthropologist might appreciate its ability to distinguish different sources of knowledge.
+	•	A philosopher might appreciate its treatment of predication and abstraction.
+	•	A linguist might appreciate its experimental grammatical architecture.
+	•	A speculative-fiction writer might appreciate its ability to construct unfamiliar ways of perceiving and describing reality.
+
+These are all legitimate ways of appreciating the same language.
+
+And there is a historical irony: some of the features that make Lojban interesting from an anthropological perspective are already present in its design history. Its evidential indicators, for example, were influenced by descriptions of American indigenous languages. lojban.org +1
+
+I would also resist calling Lojban a replacement for indigenous languages. Those languages carry generations of ecological knowledge, oral literature, social relationships, cultural memory, and unique conceptual distinctions. A planned language cannot simply inherit those things by adopting a few grammatical features.
+
+But Lojban could become a meeting ground for experimenting with them.
+
+6. An idea I would particularly like to explore with you
+
+I see three potentially complementary projects:
+	•	Anthropological Lojban: Expand its expressive capabilities by examining grammatical features of indigenous languages.
+	•	Ecological Lojban: Develop ways of expressing relationships among humans, animals, plants, landscapes, weather, and ecosystems.
+	•	Cosmological Lojban: Experiment with grammatical expression of animism, interconnected existence, spiritual experience, and alternative understandings of time and causality.
+
+The third is particularly interesting because it need not abandon Lojban’s logical foundations. It could use them to express ideas that are not ordinarily central to Western analytical philosophy.
+
+My question is this: Do you envision Lojban primarily as a language that borrows and incorporates grammatical features from indigenous languages, or as a language that could eventually develop an entirely different, indigenous-inspired way of conceptualizing the world?
+
+I suspect these are two different but complementary ambitions.
+
+VIK: 2026-12-07. I think that it’s both.
+
+CHATGPT:
+
+I think combining both ambitions makes the project considerably more interesting. In fact, I would call it an anthropologically inspired evolution of Lojban.
+
+There are two complementary layers.
+
+1. Grammatical enrichment: borrowing the mechanisms
+
+Lojban could incorporate or develop features inspired by natural indigenous languages:
+	•	Evidentiality: Distinguishing witnessed, heard, inferred, remembered, and culturally transmitted information.
+	•	Polysynthesis: Exploring ways of expressing complex relationships and multiple semantic elements within words.
+	•	Incorporation: Incorporating references to objects into predicates.
+	•	Inclusive/exclusive pronouns: Distinguishing whether the listener is included in we.
+	•	Animacy: Differentiating living, nonliving, human, animal, and other categories.
+	•	Spatial orientation: Developing more elaborate ways of expressing location and direction.
+	•	Kinship: Expressing relationships beyond the relatively simple European family vocabulary.
+
+These features could be investigated through specific languages, rather than treating indigenous languages as one homogeneous grammatical tradition.
+
+2. Conceptual enrichment: changing the worldview
+
+This is where things become particularly exciting.
+
+Imagine a Lojban that encourages speakers to express:
+	•	Humans as participants in ecological systems rather than detached observers.
+	•	Animals and plants as entities with their own relationships to the world.
+	•	Mountains, rivers, forests, and celestial bodies as participants in meaningful relationships.
+	•	Knowledge as something acquired through observation, community, tradition, and experience.
+	•	Time as seasonal, cyclical, and relational, alongside linear chronology.
+
+This would go beyond adding grammatical features. It would create opportunities for speakers to explore alternative ways of organizing their thoughts.
+
+3. A possible new direction for Lojban
+
+I would propose three complementary design principles:
+
+Principle	Purpose
+Logical transparency	Preserve Lojban’s explicit predicate relationships
+Anthropological diversity	Accommodate grammatical distinctions found in diverse natural languages
+Ecological and cosmological expressiveness	Enable alternative descriptions of existence and relationships
+ The fascinating thing is that these principles need not conflict.
+
+For example, logical precision could help express complex ecological relationships. Evidentiality could distinguish traditional knowledge from personal observation. Predicate structures could express relationships between humans and other living entities without necessarily making humans the grammatical centre of everything.
+
+I particularly like the possibility of an Lojban that is simultaneously logical, ecological, animistic, and cosmopolitan.
+
+It would not be a simulated Native American language, Aboriginal language, or Polynesian language. It would be a new constructed language informed by their linguistic discoveries and philosophical possibilities.
+
+And perhaps this is the most important distinction: Lojban need not be exclusively a language about logic. It could also be a language for exploring the many ways human beings understand reality.
