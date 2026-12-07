@@ -22,15 +22,15 @@ This is perhaps your strongest example.
 Lojban has a set of evidential indicators that explicitly identify the speaker’s relationship to a statement. The Complete Lojban Language describes these as having been derived from lists describing several American Indian languages. lojban.org +1
 
 Consider some of them:
-Lojban	Meaning
-za’a	I observe this directly
-ti’e	I hear this as hearsay
-ja’o	I conclude this
-ka’u	I know this through cultural knowledge
-se’o	I know this through internal experience
-pe’i	I opine this
-ru’a	I postulate this
-ba’a	I anticipate, experience, or remember this
+Lojban | Meaning
+za’a | I observe this directly
+ti’e | I hear this as hearsay
+ja’o | I conclude this
+ka’u | I know this through cultural knowledge
+se’o | I know this through internal experience
+pe’i	 | I opine this
+ru’a	 | I postulate this
+ba’a | I anticipate, experience, or remember this
  I particularly like ka'u, because it opens an interesting possibility: knowledge inherited through one’s culture can be grammatically distinguished from knowledge acquired through direct observation or deduction.
 Imagine an indigenous elder explaining a traditional account of the origin of a mountain. The speaker could distinguish:
 	•	What they personally witnessed.
@@ -68,12 +68,12 @@ That is a productive way of exploring alternative grammatical architectures, par
 
 I would extend your idea into several comparative research directions:
 
-Linguistic-cultural area	Features worth investigating
-Amerindian	Evidentiality, polysynthesis, incorporation, relational classification
-Australian Aboriginal	Kinship-based grammatical relationships, complex spatial systems, evidentiality
-Polynesian	Inclusive/exclusive pronouns, possessive classifications, spatial and directional systems
-Melanesian	Complex pronoun systems, serial verbs, semantic classification
-Amazonian	Evidentiality, number distinctions, person and knowledge-source marking
+Linguistic-cultural area	 | Features worth investigating
+Amerindian	 | Evidentiality, polysynthesis, incorporation, relational classification
+Australian Aboriginal | Kinship-based grammatical relationships, complex spatial systems, evidentiality
+Polynesian | Inclusive/exclusive pronouns, possessive classifications, spatial and directional systems
+Melanesian | Complex pronoun systems, serial verbs, semantic classification
+Amazonian | Evidentiality, number distinctions, person and knowledge-source marking
  These are research directions, not assertions that all languages in any one region share these features.
 
 For instance, inclusive and exclusive first-person plural pronouns are especially interesting. English we can mean either you and I or I and someone else, but not you.
@@ -94,15 +94,15 @@ Rather than asking whether Lojban is logical enough to describe mathematics, we 
 
 Some possibilities:
 
-Dimension	Experimental direction
-Evidentiality	Distinguish seeing, hearing, remembering, inferring, and culturally inherited knowledge
-Person	Inclusive and exclusive we; different relationships between speaker and listener
-Space	Elaborate directional and positional descriptions
-Time	Cyclical, seasonal, experiential, and event-oriented temporal distinctions
-Classification	Alternative ways of categorizing living things, objects, and natural phenomena
-Kinship	Grammatical expression of complex familial and social relationships
-Animacy	Different treatments of humans, animals, plants, spirits, and inanimate objects
-Predication	Describing reality through processes, relationships, and properties rather than primarily through nouns
+Dimension | Experimental direction
+Evidentiality | Distinguish seeing, hearing, remembering, inferring, and culturally inherited knowledge
+Person | Inclusive and exclusive we; different relationships between speaker and listener
+Space | Elaborate directional and positional descriptions
+Time | Cyclical, seasonal, experiential, and event-oriented temporal distinctions
+Classification | Alternative ways of categorizing living things, objects, and natural phenomena
+Kinship | Grammatical expression of complex familial and social relationships
+Animacy | Different treatments of humans, animals, plants, spirits, and inanimate objects
+Predication | Describing reality through processes, relationships, and properties rather than primarily through nouns
  There is an especially interesting opportunity here involving animacy and spirituality. One could experiment with expressing relationships between humans, animals, plants, geographical features, and spiritual entities without automatically treating the latter as merely figurative or metaphorical.
 
 That might be particularly interesting for exploring Aboriginal Australian, Native American, and Pacific cosmological vocabularies, while respecting the differences between their respective traditions.
@@ -177,10 +177,10 @@ This would go beyond adding grammatical features. It would create opportunities 
 
 I would propose three complementary design principles:
 
-Principle	Purpose
-Logical transparency	Preserve Lojban’s explicit predicate relationships
-Anthropological diversity	Accommodate grammatical distinctions found in diverse natural languages
-Ecological and cosmological expressiveness	Enable alternative descriptions of existence and relationships
+Principle | Purpose
+Logical transparency | Preserve Lojban’s explicit predicate relationships
+Anthropological diversity | Accommodate grammatical distinctions found in diverse natural languages
+Ecological and cosmological expressiveness | Enable alternative descriptions of existence and relationships
  The fascinating thing is that these principles need not conflict.
 
 For example, logical precision could help express complex ecological relationships. Evidentiality could distinguish traditional knowledge from personal observation. Predicate structures could express relationships between humans and other living entities without necessarily making humans the grammatical centre of everything.
